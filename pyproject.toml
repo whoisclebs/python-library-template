@@ -1,0 +1,39 @@
+[project]
+name = "my-project"
+version = "0.0.0"
+description = "Describe your library in one sentence."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dependencies = []
+
+[project.urls]
+Source = "https://github.com/whoisclebs/python-library-template"
+Issues = "https://github.com/whoisclebs/python-library-template/issues"
+Changelog = "https://github.com/whoisclebs/python-library-template/blob/main/CHANGELOG.md"
+
+[dependency-groups]
+dev = ["mypy>=2.5", "pytest>=9.2", "ruff>=0.17.8"]
+
+[build-system]
+requires = ["uv_build>=0.13,<0.15"]
+build-backend = "uv_build"
+
+[tool.mypy]
+strict = true
+files = ["src", "tests"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = ["--strict-config", "--strict-markers"]
+filterwarnings = ["error"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+extend-select = ["B", "C4", "I", "PT", "RUF", "S", "SIM", "UP"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101", "S603"]
