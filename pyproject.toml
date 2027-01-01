@@ -17,7 +17,7 @@ Changelog = "https://github.com/whoisclebs/python-library-template/blob/main/CHA
 dev = ["mypy>=2.5", "pytest>=9.2", "ruff>=0.17.8"]
 
 [build-system]
-requires = ["uv_build>=0.13,<0.15"]
+requires = ["uv_build>=0.14.0,<0.15"]
 build-backend = "uv_build"
 
 [tool.mypy]
